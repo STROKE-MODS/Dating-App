@@ -1,0 +1,10 @@
+C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/CMakeFiles/smart_match.dir
+C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/CMakeFiles/smart_match_qmlimportscan.dir
+C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/CMakeFiles/list_install_components.dir
+C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/CMakeFiles/install.dir
+C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/CMakeFiles/install/local.dir
+C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/CMakeFiles/install/strip.dir
+C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/CMakeFiles/smart_match_autogen_timestamp_deps.dir
+C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/CMakeFiles/smart_match_autogen.dir

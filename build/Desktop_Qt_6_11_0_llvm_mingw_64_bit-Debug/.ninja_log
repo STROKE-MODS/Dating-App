@@ -1,0 +1,26 @@
+# ninja log v6
+69	552	8022688150547963	.qt/qml_imports/smart_match_build.cmake	dc9ce5caefe5c7e2
+69	552	8022688150547963	C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/.qt/qml_imports/smart_match_build.cmake	dc9ce5caefe5c7e2
+554	17285	8022688313601781	smart_match_autogen/timestamp	1b71a47709b1617d
+554	17285	8022688313601781	smart_match_autogen/mocs_compilation.cpp	1b71a47709b1617d
+554	17285	8022688313601781	C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/smart_match_autogen/timestamp	1b71a47709b1617d
+554	17285	8022688313601781	C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/smart_match_autogen/mocs_compilation.cpp	1b71a47709b1617d
+17363	17919	8022688323808329	smart_match_autogen/EWIEGA46WW/qrc_resources.cpp	7ad63f23a9c9e768
+17363	17919	8022688323808329	C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/smart_match_autogen/EWIEGA46WW/qrc_resources.cpp	7ad63f23a9c9e768
+17955	31550	8022688324756067	CMakeFiles/smart_match.dir/ProfileManager.cpp.obj	ce04c01fbfa0d5e
+17947	31597	8022688324667942	CMakeFiles/smart_match.dir/AuthManager.cpp.obj	a0b8c18de62ef9b6
+17965	32463	8022688324845862	CMakeFiles/smart_match.dir/MatchEngine.cpp.obj	11267bdad26ee12e
+17937	34254	8022688324566577	CMakeFiles/smart_match.dir/Databasemanager.cpp.obj	3adedbcb288f4dba
+17928	45768	8022688324476807	CMakeFiles/smart_match.dir/main.cpp.obj	614a224e2c32ad10
+17920	47362	8022688324391890	CMakeFiles/smart_match.dir/smart_match_autogen/mocs_compilation.cpp.obj	41c7db3808e3ebb
+34254	48164	8022688487742462	CMakeFiles/smart_match.dir/AnalyticsManager.cpp.obj	1d70290c2e4304c0
+32464	49030	8022688469834823	CMakeFiles/smart_match.dir/NotificationPoller.cpp.obj	a0c521b4673a8119
+47363	50491	8022688618835091	CMakeFiles/smart_match.dir/smart_match_autogen/EWIEGA46WW/qrc_resources.cpp.obj	3cb6b5a89a7ec44e
+31597	54283	8022688461176565	CMakeFiles/smart_match.dir/DatabaseWorker.cpp.obj	bbc0fbddaad36161
+31551	54711	8022688460706940	CMakeFiles/smart_match.dir/ChatManager.cpp.obj	66ad0f3648ed33fb
+45769	57142	8022688602899504	CMakeFiles/smart_match.dir/LoveRouletteManager.cpp.obj	91eba14b945203e4
+57143	57687	8022688716624606	smart_match.exe	a71574808664812d
+196	463	8022691829188888	smart_match_autogen/EWIEGA46WW/qrc_resources.cpp	7ad63f23a9c9e768
+196	463	8022691829188888	C:/Users/Dell/Desktop/smart_match/smart_match/build/Desktop_Qt_6_11_0_llvm_mingw_64_bit-Debug/smart_match_autogen/EWIEGA46WW/qrc_resources.cpp	7ad63f23a9c9e768
+464	1887	8022691829371380	CMakeFiles/smart_match.dir/smart_match_autogen/EWIEGA46WW/qrc_resources.cpp.obj	3cb6b5a89a7ec44e
+1888	2315	8022691843603977	smart_match.exe	a71574808664812d

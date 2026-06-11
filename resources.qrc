@@ -1,0 +1,32 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/main.qml</file>
+        <file>qml/LoginPage.qml</file>
+        <file>qml/RegisterPage.qml</file>
+        <file>qml/MainShell.qml</file>
+        <file>qml/MatchListPage.qml</file>
+        <file>qml/ProfileDetailPage.qml</file>
+        <file>qml/ChatRequestsPage.qml</file>
+        <file>qml/ChatPage.qml</file>
+        <file>qml/MyProfilePage.qml</file>
+        <file>qml/SettingsPage.qml</file>
+        <file>qml/ToastNotification.qml</file>
+        <file>qml/SplashScreen.qml</file>
+        <file>qml/SoundManager.qml</file>
+        <file>sounds/click.wav</file>
+        <file>sounds/like.wav</file>
+        <file>sounds/match.wav</file>
+        <file>sounds/nope.wav</file>
+        <file>sounds/pop.wav</file>
+        <file>sounds/send.wav</file>
+        <file>sounds/success.wav</file>
+        <file>sounds/whoosh.wav</file>
+        <file>qml/AnalyticsPage.qml</file>
+        <file>qml/CommStyleQuiz.qml</file>
+        <file>qml/AdminPage.qml</file>
+        <file>qml/InboxPage.qml</file>
+        <file>qml/FollowListPage.qml</file>
+        <file>qml/TraitQuizPage.qml</file>
+        <file>qml/LocationMapPage.qml</file>
+    </qresource>
+</RCC>
